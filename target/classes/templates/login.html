@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Construction | Login</title>
+  <link rel="stylesheet" href="/style.css"/>
+</head>
+<body>
+<div class="card">
+  <h1>My Construction</h1>
+  <h2>Ingreso</h2>
+  <form method="post" action="/login">
+    <label>Usuario</label>
+    <input type="text" name="username" required placeholder="admin"/>
+    <label>Contraseña</label>
+    <input type="password" name="password" required placeholder="admin123"/>
+    <button type="submit">Entrar</button>
+  </form>
+  <div class="error" th:if="${error}" th:text="${error}"></div>
+  <p class="hint">Hint: admin / admin123</p>
+</div>
+</body>
+</html>
